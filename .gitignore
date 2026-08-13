@@ -1,0 +1,14 @@
+# This repository ships only the core GMAF-Net files at the repo root.
+# Ignore everything at the top level, then allow-list the core files.
+/*
+
+# Core GMAF-Net code
+!/README.md
+!/.gitignore
+!/args.py
+!/data.py
+!/graph.py
+!/model.py
+!/tool.py
+!/train.py
+!/train_all.py
